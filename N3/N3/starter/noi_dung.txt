@@ -1,0 +1,31 @@
+Nội dung trang. Giữ nguyên câu chữ; dòng trong ngoặc tròn là ghi chú về vai trò của từng phần, không đưa vào trang.
+
+(phần đầu trang)
+Câu lạc bộ cây ban công Lá Mới
+Ba liên kết chính của trang:
+  Trang chủ -> index.html
+  Đăng ký thành viên -> thanh-vien.html
+  Lịch họp -> dòng lịch họp ở cuối trang
+
+(bài hướng dẫn chính của trang)
+Tên bài: Tưới cây ban công mùa nắng
+Ban công phòng trọ nóng gấp đôi trong phòng; tưới sai giờ thì cây héo dù đất vẫn ướt.
+
+Mục: Tưới lúc nào
+Tưới trước 8 giờ sáng hoặc sau 5 giờ chiều, không tưới giữa trưa.
+
+Mục: Tưới bao nhiêu (ba ý ngang hàng)
+Chậu nhỏ: một cốc nước mỗi ngày.
+Chậu lớn: hai cốc nước, cách ngày.
+Cây mọng nước: mỗi tuần một lần.
+
+Mục: Dấu hiệu cây thiếu nước
+Lá rũ xuống buổi chiều và mép lá khô vàng là cây cần thêm nước.
+
+(khung tin của câu lạc bộ, không thuộc bài hướng dẫn)
+Tiêu đề: Đổi cây tháng này
+Mang một chậu cây con tới buổi họp để đổi lấy cây khác.
+
+(cuối trang)
+Lịch họp: 19 giờ thứ Năm hằng tuần, phòng sinh hoạt số 5.
+Câu lạc bộ thuộc Hội sinh viên khoa Môi trường.
